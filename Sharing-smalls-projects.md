@@ -5,7 +5,7 @@ Hi this is EA3DYY from Vic (Barcelona). I'm a Hamradio from 16 years old and now
 
 This project allows us to turn on and off up to 8 devices through a system of auto-coupled relays and connected to a Raspberry Pi.
 
-{{https://github.com/ea3dyy/Joan-F/issues/1#issue-852814101|Reles}}
+![Relais](https://user-images.githubusercontent.com/82098714/113935970-7aecfd00-97f7-11eb-94fe-301e259160f6.jpg)
 
 The program developed in Python, allows you to view the switches of each device from a small 7 "screen or remotely by executing the program through VNC.
 
