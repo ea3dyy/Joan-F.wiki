@@ -3,6 +3,7 @@ Hi this is Joan F. EA3DYY, from Vic (Barcelona). I'm a Hamradio since 16 years o
 Just download and fill free.
 
 73
+----//-----
 
 ## 1.- Remote swich up to 8 devices
 
