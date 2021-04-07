@@ -4,7 +4,7 @@ Just download and fill free. 73
 
 ## 1.- Remote swich up to 8 devices
 
-This project allows us to turn on and off up to 8 devices through an optocoupled relays system and connected to a Raspberry Pi.
+This project allows us to turn on and off up to 8 devices through an optocoupled relays system connected to a Raspberry Pi.
 
 ![Relais](https://user-images.githubusercontent.com/82098714/113935970-7aecfd00-97f7-11eb-94fe-301e259160f6.jpg)
 
