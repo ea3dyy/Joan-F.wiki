@@ -1,6 +1,7 @@
 Hi this is Joan F. EA3DYY, from Vic (Barcelona). I'm a Hamradio since 16 years old and now I'm glad to share my projects in Python and other experiences with Raspbery Pi. 
 
-Just download and fill free. 73
+Just download and fill free.
+73
 
 ## 1.- Remote swich up to 8 devices
 
