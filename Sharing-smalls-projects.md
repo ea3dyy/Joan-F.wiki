@@ -10,7 +10,7 @@ This project allows us to turn on and off up to 8 devices through a system of au
 The program developed in Python, allows you to view the switches of each device from a small 7 "screen or remotely by executing the program through VNC.
 
 **Watch the video.**
-
+![Pantalla](https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg)
 
 **Download [https://github.com/ea3dyy/Joan-F/blob/main/connexions.py](connexions.py) file**.
 
