@@ -12,9 +12,9 @@ This project allows us to turn on and off up to 8 devices through an optocoupled
 
 ![Relais](https://user-images.githubusercontent.com/82098714/113935970-7aecfd00-97f7-11eb-94fe-301e259160f6.jpg)
 
-Software developed in Python, allows to switch each device from a small 7" screen or also remotely trough internet wih VNC.
+Software developed in Python, allows to switch each device from a small 7" touch screen or also remotely trough internet wih VNC.
 
-**Small 7" screen.**
+**Small 7" touch screen.**
 
 [![Pantalla](https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg)](https://youtu.be/D0h8HM2Fopk)
 
