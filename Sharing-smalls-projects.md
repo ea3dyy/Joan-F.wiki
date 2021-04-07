@@ -16,12 +16,7 @@ Software developed in Python, allows to switch each device from a small 7" scree
 
 **Small 7" screen.**
 
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
-
 [![Pantalla](https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg)](https://youtu.be/D0h8HM2Fopk)
-
-
-![https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg](https://youtu.be/D0h8HM2Fopk)
 
 [Watch video](https://youtu.be/D0h8HM2Fopk)
 
