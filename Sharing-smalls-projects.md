@@ -1,7 +1,7 @@
 Welcome to the EA3DYY, Joan-F wiki!
 Hi this is EA3DYY from Vic (Barcelona). I'm a Hamradio from 16 years old and now I'm glad to share my projects in Python programing and other experiences with Raspbery Pi. Just download and fill free. 73
 
-## Remote swich up to 8 devices
+## 1.- Remote swich up to 8 devices
 
 This project allows us to turn on and off up to 8 devices through an optocoupled relays system and connected to a Raspberry Pi.
 
