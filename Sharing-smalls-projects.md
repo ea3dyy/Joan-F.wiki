@@ -16,9 +16,9 @@ Software developed in Python, allows to switch each device from a small 7" touch
 
 **Small 7" touch screen.**
 
-[![Pantalla](https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg)](https://youtu.be/D0h8HM2Fopk)
-
 [Watch video](https://youtu.be/D0h8HM2Fopk)
+
+[![Pantalla](https://user-images.githubusercontent.com/82098714/113937494-86d9be80-97f9-11eb-804a-11d7d6bf79f4.jpg)](https://youtu.be/D0h8HM2Fopk)
 
 Python program turns high and low level the GPIO pins to active the relais. It uses Tkinter and Canvas library to create the graphic interface.
 
