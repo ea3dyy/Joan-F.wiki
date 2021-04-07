@@ -24,14 +24,14 @@ The set starts from a regulated 5V power supply and a minimum of 15V.
 
 **GPIO CONNECTIONS**.
 
-GPIO 7 switches 5V to device 1
-GPIO 11 switches 5V to device 2
-GPIO 12 switches 5V to device 3
-GPIO 13 switches 5V to device 4
-GPIO 15 switches 220V AC to device 5
-GPIO 16 switches 220V AC to device 6
-GPIO 18 switches 220V AC to device 7
-GPIO 22 switches 220V AC to device 8
+* GPIO 7 switches 5V to device 1
+* GPIO 11 switches 5V to device 2
+* GPIO 12 switches 5V to device 3
+* GPIO 13 switches 5V to device 4
+* GPIO 15 switches 220V AC to device 5
+* GPIO 16 switches 220V AC to device 6
+* GPIO 18 switches 220V AC to device 7
+* GPIO 22 switches 220V AC to device 8
 
 
 
