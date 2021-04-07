@@ -15,7 +15,7 @@ The software developed in Python, allows to control the switches of each device 
 
 [Watch video](https://youtu.be/D0h8HM2Fopk)
 
-Python program turns high and low GPIO pins to active the relais. It uses Tkinter and Canvas library to create the graphic interface.
+Python program turns high and low level the GPIO pins to active the relais. It uses Tkinter and Canvas library to create the graphic interface.
 
 **Download [https://github.com/ea3dyy/Joan-F/blob/main/connexions.py](connexions.py) file**.
 
