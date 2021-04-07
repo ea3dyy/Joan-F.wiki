@@ -18,7 +18,7 @@ Software developed in Python, allows to switch each device from a small 7" scree
 
 Python program turns high and low level the GPIO pins to active the relais. It uses Tkinter and Canvas library to create the graphic interface.
 
-**Download [https://github.com/ea3dyy/Joan-F/blob/main/connexions.py](connexions.py) file**.
+**[Download  connexions.py file.](https://github.com/ea3dyy/Joan-F/blob/main/connexions.py) **.
 
 In this project it is proposed to control 4 devices powered at 5V such as Raspberry Pi and another 4 devices connected to 220V up to 10V.
 The set starts from a regulated 5V power supply and a minimum of 15V. 
