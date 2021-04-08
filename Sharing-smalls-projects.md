@@ -24,7 +24,7 @@ Python program turns high and low level the GPIO pins to active the relais. It u
 
 **[Download  connexions.py file.](https://github.com/ea3dyy/Joan-F/blob/main/connexions.py) **.
 
-In this project it is proposed to control 4 devices powered at 5V, such as Raspberry Pi or cellphones charging, and another 4 devices connected to 220V up to 10V.
+In this project it is proposed to control 4 devices powered at 5V, such as Raspberry Pi or cellphones charging, and another 4 devices connected to 220V up to 10A.
 
 The set starts from a regulated 5V and 15A of a power supply. 
 
